@@ -21,7 +21,7 @@
   "homepage": "https://github.com/jamesrock/2048#readme",
   "dependencies": {
     "node-sass": "^4.12.0",
-    "webpack": "^4.38.0"
+    "webpack": "^5.107.2"
   },
   "devDependencies": {
     "webpack-cli": "^3.3.6"

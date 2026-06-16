@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/jamesrock/2048#readme",
   "dependencies": {
-    "node-sass": "^4.12.0",
+    "node-sass": "^9.0.0",
     "webpack": "^4.38.0"
   },
   "devDependencies": {
